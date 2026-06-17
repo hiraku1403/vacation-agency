@@ -1,0 +1,39 @@
+/* globals.css — Portal de Viagens */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+:root {
+  --bg:          #F8F4EE;
+  --surface:     #FFFFFF;
+  --borda:       #E8DDD0;
+  --texto:       #1A1208;
+  --texto-dim:   #6B5C48;
+  --texto-muted: #A8957F;
+  --acento:      #C4622D;       /* terracota */
+  --acento-dim:  #A84E22;
+  --dourado:     #C9991A;
+  --verde:       #2D5A3D;
+  --fonte-display: 'Cormorant Garamond', Georgia, serif;
+  --fonte-corpo:   'DM Sans', sans-serif;
+  --max-w: 1200px;
+  --raio: 12px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; scroll-behavior: smooth; }
+
+body {
+  font-family: var(--fonte-corpo);
+  background: var(--bg);
+  color: var(--texto);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration: none; }
+
+h1, h2, h3, h4 {
+  font-family: var(--fonte-display);
+  line-height: 1.15;
+  font-weight: 600;
+}

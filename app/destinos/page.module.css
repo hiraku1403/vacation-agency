@@ -1,0 +1,100 @@
+/* destinos/page.module.css — Listagem de Destinos */
+
+.heroBanner {
+  background: var(--texto);
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.heroInner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+}
+
+.eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--acento);
+  margin-bottom: 0.75rem;
+}
+
+.titulo {
+  font-family: var(--fonte-display);
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.02em;
+}
+
+.subtitulo {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.6);
+  max-width: 44ch;
+  margin: 0 auto;
+  font-weight: 300;
+  line-height: 1.7;
+}
+
+/* ── Conteúdo ─────────────────────────────────────────────── */
+.conteudo {
+  max-width: var(--max-w);
+  margin: 3rem auto;
+  padding: 0 2rem;
+}
+
+/* Filtros */
+.filtros {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--borda);
+}
+
+.filtroBtn {
+  padding: 0.4em 1.1em;
+  border: 1.5px solid var(--borda);
+  border-radius: 999px;
+  background: transparent;
+  font-family: var(--fonte-corpo);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--texto-dim);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.filtroBtn:hover { border-color: var(--acento); color: var(--acento); }
+
+.filtroBtnAtivo {
+  background: var(--acento);
+  border-color: var(--acento);
+  color: #fff;
+}
+
+/* Grid de cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+.contagem {
+  font-size: 0.82rem;
+  color: var(--texto-muted);
+  margin-top: 2rem;
+  text-align: right;
+}
+
+@media (max-width: 900px) {
+  .grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 580px) {
+  .conteudo { padding: 0 1.25rem; }
+  .grid { grid-template-columns: 1fr; }
+}

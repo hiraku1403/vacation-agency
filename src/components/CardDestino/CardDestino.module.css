@@ -1,0 +1,133 @@
+/* CardDestino.module.css — CSS Module */
+
+.card {
+  display: block;
+  border-radius: var(--raio);
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--borda);
+  box-shadow: 0 2px 16px rgba(26,18,8,.07);
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.3s cubic-bezier(0.4,0,0.2,1),
+              box-shadow 0.3s cubic-bezier(0.4,0,0.2,1);
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 48px rgba(26,18,8,.16);
+}
+
+/* Área da imagem */
+.imagemWrap {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.imagem {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s cubic-bezier(0.4,0,0.2,1);
+  display: block;
+}
+
+.card:hover .imagem {
+  transform: scale(1.07);
+}
+
+/* Overlay gradiente sobre a imagem */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(26,18,8,0.65) 0%,
+    rgba(26,18,8,0.1) 50%,
+    transparent 100%
+  );
+}
+
+/* Badge de continente */
+.badge {
+  position: absolute;
+  top: 0.85rem;
+  left: 0.85rem;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #fff;
+  background: rgba(26,18,8,0.55);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 999px;
+  padding: 0.28em 0.75em;
+}
+
+/* País sobre a imagem */
+.pais {
+  position: absolute;
+  bottom: 0.85rem;
+  right: 0.85rem;
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.8);
+  font-weight: 500;
+}
+
+/* Corpo do card */
+.corpo {
+  padding: 1.25rem;
+}
+
+.nome {
+  font-family: var(--fonte-display);
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: var(--texto);
+  line-height: 1.2;
+  margin-bottom: 0.45rem;
+}
+
+.descricao {
+  font-size: 0.875rem;
+  color: var(--texto-dim);
+  line-height: 1.6;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+/* Rodapé do card */
+.rodape {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--borda);
+}
+
+.verMais {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--acento);
+  letter-spacing: 0.04em;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  transition: gap 0.2s;
+}
+
+.card:hover .verMais {
+  gap: 0.55rem;
+}
+
+.melhorEpoca {
+  font-size: 0.72rem;
+  color: var(--texto-muted);
+  font-style: italic;
+}
